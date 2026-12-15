@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T01:12:26+00:00",
+  "fetchedAt": "2026-12-15T06:53:28+00:00",
   "units": [
     {
       "name": "Fountain Dining Hall",
@@ -335,11 +335,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-13",
+          "date": "2026-12-15",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-16",
           "text": "Closed all day"
         }
       ]
@@ -1564,11 +1564,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-13",
+          "date": "2026-12-15",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-16",
           "text": "Closed all day"
         }
       ]
@@ -2491,11 +2491,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-13",
+          "date": "2026-12-15",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-16",
           "text": "Closed all day"
         }
       ]
@@ -2503,374 +2503,6 @@
     {
       "name": "Case Dining Hall",
       "days": [
-        {
-          "date": "2026-12-13",
-          "label": "Sunday, December 13, 2026",
-          "meals": [
-            {
-              "meal": "Dinner",
-              "stations": [
-                {
-                  "name": "Extras",
-                  "items": [
-                    {
-                      "name": "Shredded Iceburg Lettuce",
-                      "tags": [
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Sliced Tomatoes",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Cheddar Cheese",
-                      "tags": [
-                        "Contains Dairy",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Pickle Chips",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Sliced Onions",
-                      "tags": []
-                    }
-                  ]
-                },
-                {
-                  "name": "Entree",
-                  "items": [
-                    {
-                      "name": "Baked Sweet Potato",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Roasted Cajun Chicken",
-                      "tags": []
-                    },
-                    {
-                      "name": "Jambalaya",
-                      "tags": [
-                        "Contains Pork",
-                        "Contains Seafood"
-                      ]
-                    },
-                    {
-                      "name": "Cajun Rice",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Cajun Steamed Broccoli",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Grill Stations",
-                  "items": [
-                    {
-                      "name": "Grilled Chicken Breast",
-                      "tags": [
-                        "Halal (U)"
-                      ]
-                    },
-                    {
-                      "name": "Beef Patty",
-                      "tags": []
-                    },
-                    {
-                      "name": "Black Bean Burger Patty",
-                      "tags": [
-                        "Soy",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Cheese Tortellini w/ Marinara",
-                      "tags": [
-                        "Contains Dairy",
-                        "Contains Gluten",
-                        "Eggs",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Citrus Glazed Baby Carrots",
-                      "tags": [
-                        "Contains Dairy",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Peppers & Onions",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "French Fries",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Roasted Bratwurst",
-                      "tags": [
-                        "Contains Pork"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Display",
-                  "items": [
-                    {
-                      "name": "Asian Grain Bowl with Chicken",
-                      "tags": [
-                        "Contains Gluten",
-                        "Contains Sesame",
-                        "Soy"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Soup",
-                  "items": [
-                    {
-                      "name": "Soup Du Jour",
-                      "tags": []
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "date": "2026-12-14",
-          "label": "Monday, December 14, 2026",
-          "meals": [
-            {
-              "meal": "Breakfast",
-              "stations": []
-            },
-            {
-              "meal": "Lunch",
-              "stations": []
-            },
-            {
-              "meal": "Dinner",
-              "stations": [
-                {
-                  "name": "Extras",
-                  "items": [
-                    {
-                      "name": "Shredded Lettuce",
-                      "tags": [
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Sliced Tomatoes",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "American Cheese",
-                      "tags": [
-                        "Contains Dairy",
-                        "Soy"
-                      ]
-                    },
-                    {
-                      "name": "Kosher Dill Pickle Chip",
-                      "tags": [
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Sliced Onions",
-                      "tags": []
-                    },
-                    {
-                      "name": "Asian Slaw",
-                      "tags": [
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Entree",
-                  "items": [
-                    {
-                      "name": "Baked Sweet Potato",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Lemon Herb Rotisserie Chicken",
-                      "tags": [
-                        "Halal (U)"
-                      ]
-                    },
-                    {
-                      "name": "Blackened Brussel Sprouts",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Bourbon Glazed Salmon",
-                      "tags": [
-                        "Contains Gluten",
-                        "Contains Seafood",
-                        "Soy",
-                        "Halal (U)"
-                      ]
-                    },
-                    {
-                      "name": "Cajun Roasted Redskin Potatoes",
-                      "tags": []
-                    }
-                  ]
-                },
-                {
-                  "name": "Grill Stations",
-                  "items": [
-                    {
-                      "name": "Grilled Chicken Breast",
-                      "tags": [
-                        "Halal (U)"
-                      ]
-                    },
-                    {
-                      "name": "Black Bean Burger Patty",
-                      "tags": [
-                        "Soy",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Crispy Orange Chicken",
-                      "tags": [
-                        "Contains Gluten",
-                        "Contains Sesame",
-                        "Soy"
-                      ]
-                    },
-                    {
-                      "name": "Crispy Tofu Bites",
-                      "tags": [
-                        "Soy",
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Mandarin Stir Fry",
-                      "tags": []
-                    },
-                    {
-                      "name": "Brioche Bun",
-                      "tags": [
-                        "Contains Gluten"
-                      ]
-                    },
-                    {
-                      "name": "Beef Patty",
-                      "tags": []
-                    },
-                    {
-                      "name": "White Basmati Rice",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Creamy Chicken Pesto Pasta",
-                      "tags": [
-                        "Contains Dairy",
-                        "Contains Gluten"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Display",
-                  "items": [
-                    {
-                      "name": "BBQ Chicken Wings",
-                      "tags": []
-                    },
-                    {
-                      "name": "Homestyle Ranch Dressing",
-                      "tags": [
-                        "Contains Dairy",
-                        "Eggs",
-                        "Vegetarian"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Soup",
-                  "items": [
-                    {
-                      "name": "Soup Du Jour",
-                      "tags": []
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-12-15",
           "label": "Tuesday, December 15, 2026",
@@ -3524,12 +3156,12 @@
       ],
       "hours": [
         {
-          "date": "2026-12-13",
-          "text": "Closed all day"
+          "date": "2026-12-15",
+          "text": "7:00am - 1:30pm"
         },
         {
-          "date": "2026-12-14",
-          "text": "Closed all day"
+          "date": "2026-12-16",
+          "text": "7:00am - 1:30pm"
         }
       ]
     },
@@ -4732,11 +4364,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-13",
+          "date": "2026-12-15",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-14",
+          "date": "2026-12-16",
           "text": "Closed all day"
         }
       ]
