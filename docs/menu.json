@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T04:27:38+00:00",
+  "fetchedAt": "2026-12-16T19:32:28+00:00",
   "units": [
     {
       "name": "Fountain Dining Hall",
@@ -335,11 +335,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "text": "Closed all day"
         }
       ]
@@ -1564,11 +1564,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "text": "Closed all day"
         }
       ]
@@ -2491,11 +2491,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "text": "Closed all day"
         }
       ]
@@ -2503,220 +2503,6 @@
     {
       "name": "Case Dining Hall",
       "days": [
-        {
-          "date": "2026-12-15",
-          "label": "Tuesday, December 15, 2026",
-          "meals": [
-            {
-              "meal": "Breakfast",
-              "stations": []
-            },
-            {
-              "meal": "Lunch",
-              "stations": []
-            },
-            {
-              "meal": "Dinner",
-              "stations": [
-                {
-                  "name": "Extras",
-                  "items": [
-                    {
-                      "name": "Red Onion",
-                      "tags": []
-                    },
-                    {
-                      "name": "Shredded Iceburg Lettuce",
-                      "tags": [
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Sliced Tomatoes",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Provolone Cheese",
-                      "tags": [
-                        "Contains Dairy"
-                      ]
-                    },
-                    {
-                      "name": "Pickle Spears",
-                      "tags": [
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Caribbean Jerk Sauce",
-                      "tags": [
-                        "Soy",
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Entree",
-                  "items": [
-                    {
-                      "name": "Baked Sweet Potato",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Jamaican Jerk Chicken",
-                      "tags": [
-                        "Soy"
-                      ]
-                    },
-                    {
-                      "name": "Jerk Glazed Pork Tenderloin",
-                      "tags": [
-                        "Contains Gluten",
-                        "Contains Pork",
-                        "Soy"
-                      ]
-                    },
-                    {
-                      "name": "Herb Roasted Red Potatoes",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Carolina Cornbread",
-                      "tags": [
-                        "Contains Dairy",
-                        "Contains Gluten",
-                        "Eggs",
-                        "Soy",
-                        "Halal (U)",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Garlic Snap Peas",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Grill Stations",
-                  "items": [
-                    {
-                      "name": "Beef Patty",
-                      "tags": []
-                    },
-                    {
-                      "name": "Brioche Bun",
-                      "tags": [
-                        "Contains Gluten"
-                      ]
-                    },
-                    {
-                      "name": "Grilled Chicken Breast",
-                      "tags": [
-                        "Halal (U)"
-                      ]
-                    },
-                    {
-                      "name": "Spaghetti Al Forno",
-                      "tags": [
-                        "Contains Dairy",
-                        "Contains Gluten"
-                      ]
-                    },
-                    {
-                      "name": "Beyond Meat Burger Patty",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Jamaican Beef Patties",
-                      "tags": [
-                        "Contains Gluten",
-                        "Soy"
-                      ]
-                    },
-                    {
-                      "name": "Caramelized Onions",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Roasted Zucchini & Squash",
-                      "tags": [
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Hamburger Roll",
-                      "tags": [
-                        "Contains Gluten",
-                        "Contains Sesame"
-                      ]
-                    },
-                    {
-                      "name": "Turkey  Burger Patty",
-                      "tags": []
-                    }
-                  ]
-                },
-                {
-                  "name": "Display",
-                  "items": [
-                    {
-                      "name": "Chicken BLT Wrap",
-                      "tags": [
-                        "Contains Gluten",
-                        "Contains Pork",
-                        "Eggs"
-                      ]
-                    },
-                    {
-                      "name": "Chipped Potatoes",
-                      "tags": []
-                    }
-                  ]
-                },
-                {
-                  "name": "Soup",
-                  "items": [
-                    {
-                      "name": "Soup Du Jour",
-                      "tags": []
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-12-16",
           "label": "Wednesday, December 16, 2026",
@@ -3156,11 +2942,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "text": "7:00am - 1:30pm"
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "text": "7:00am - 1:30pm"
         }
       ]
@@ -4364,11 +4150,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-16",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "text": "Closed all day"
         }
       ]
