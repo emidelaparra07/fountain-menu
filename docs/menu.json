@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T19:32:28+00:00",
+  "fetchedAt": "2026-12-17T15:55:58+00:00",
   "units": [
     {
       "name": "Fountain Dining Hall",
@@ -335,11 +335,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "text": "Closed all day"
         }
       ]
@@ -1564,11 +1564,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "text": "Closed all day"
         }
       ]
@@ -2491,11 +2491,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "text": "Closed all day"
         }
       ]
@@ -2503,201 +2503,6 @@
     {
       "name": "Case Dining Hall",
       "days": [
-        {
-          "date": "2026-12-16",
-          "label": "Wednesday, December 16, 2026",
-          "meals": [
-            {
-              "meal": "Breakfast",
-              "stations": []
-            },
-            {
-              "meal": "Lunch",
-              "stations": []
-            },
-            {
-              "meal": "Dinner",
-              "stations": [
-                {
-                  "name": "Extras",
-                  "items": [
-                    {
-                      "name": "Kosher Dill Pickle Chip",
-                      "tags": [
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Sliced Tomatoes",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Sliced Onions",
-                      "tags": []
-                    },
-                    {
-                      "name": "Shredded Lettuce",
-                      "tags": [
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "American Cheese",
-                      "tags": [
-                        "Contains Dairy",
-                        "Soy"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Entree",
-                  "items": [
-                    {
-                      "name": "Baked Sweet Potato",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Asian Roasted Chicken Thighs",
-                      "tags": []
-                    },
-                    {
-                      "name": "Baked Asian Tilapia",
-                      "tags": [
-                        "Contains Seafood"
-                      ]
-                    },
-                    {
-                      "name": "Jasmine Rice",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Garlic Green Beans",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Grill Stations",
-                  "items": [
-                    {
-                      "name": "Grilled Chicken Breast",
-                      "tags": [
-                        "Halal (U)"
-                      ]
-                    },
-                    {
-                      "name": "Seasoned Turkey Burger",
-                      "tags": []
-                    },
-                    {
-                      "name": "Grilled Portobello Mushroom",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Spring Roll",
-                      "tags": [
-                        "Contains Gluten",
-                        "Contains Sesame",
-                        "Soy",
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Roasted Cauliflower",
-                      "tags": [
-                        "Halal (U)",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Pasta Primavera",
-                      "tags": [
-                        "Contains Dairy",
-                        "Contains Gluten",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Crispy Korean BBQ Tofu",
-                      "tags": [
-                        "Contains Gluten",
-                        "Contains Sesame",
-                        "Soy",
-                        "Vegan",
-                        "Vegetarian"
-                      ]
-                    },
-                    {
-                      "name": "Hamburger Roll",
-                      "tags": [
-                        "Contains Gluten",
-                        "Contains Sesame"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Display",
-                  "items": [
-                    {
-                      "name": "Meatball Sub",
-                      "tags": [
-                        "Contains Dairy",
-                        "Contains Gluten",
-                        "Contains Sesame",
-                        "Eggs",
-                        "Soy"
-                      ]
-                    },
-                    {
-                      "name": "Coleslaw",
-                      "tags": [
-                        "Eggs",
-                        "Halal (U)",
-                        "Vegetarian"
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "name": "Soup",
-                  "items": [
-                    {
-                      "name": "Soup Du Jour",
-                      "tags": []
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
         {
           "date": "2026-12-17",
           "label": "Thursday, December 17, 2026",
@@ -2942,11 +2747,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "text": "7:00am - 1:30pm"
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "text": "7:00am - 1:30pm"
         }
       ]
@@ -4150,11 +3955,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-16",
+          "date": "2026-12-17",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "text": "Closed all day"
         }
       ]
