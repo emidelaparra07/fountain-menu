@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T16:41:00+00:00",
+  "fetchedAt": "2026-12-25T16:43:13+00:00",
   "units": [
     {
       "name": "Fountain Dining Hall",
@@ -335,11 +335,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "text": "Closed all day"
         }
       ]
@@ -1564,11 +1564,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "text": "Closed all day"
         }
       ]
@@ -2491,11 +2491,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "text": "Closed all day"
         }
       ]
@@ -2747,11 +2747,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "text": "Closed all day"
         }
       ]
@@ -3955,11 +3955,11 @@
       ],
       "hours": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "text": "Closed all day"
         },
         {
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "text": "Closed all day"
         }
       ]
